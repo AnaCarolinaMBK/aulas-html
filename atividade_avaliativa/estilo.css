@@ -1,0 +1,211 @@
+
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+    padding: 35px 50px;
+}
+
+/* =================================
+   TÍTULO PRINCIPAL
+================================= */
+
+h1 {
+    text-align: center;
+    color: #263b5e;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+/* =================================
+   SUBTÍTULOS
+================================= */
+
+h2 {
+    max-width: 1200px;
+    margin: 25px auto 15px;
+    color: #263b5e;
+    font-size: 22px;
+}
+
+/* =================================
+   FORMULÁRIO
+================================= */
+
+form {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    align-items: end;
+    gap: 20px;
+}
+
+/* CAMPOS DO FORMULÁRIO */
+
+form label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: bold;
+    color: #444;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    outline: none;
+    font-size: 15px;
+}
+
+form input:focus {
+    border-color: #2878d0;
+}
+
+/* =================================
+   BOTÃO SALVAR
+================================= */
+
+form button {
+    min-width: 130px;
+    padding: 12px;
+    background-color: #2878d0;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #185da8;
+}
+
+/* =================================
+   TABELA
+================================= */
+
+table {
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* CABEÇALHO */
+
+thead {
+    background-color: #2878d0;
+    color: white;
+}
+
+th {
+    padding: 16px;
+    font-size: 15px;
+}
+
+/* CÉLULAS */
+
+td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* LINHAS ALTERNADAS */
+
+tbody tr:nth-child(even) {
+    background-color: #f5f8fc;
+}
+
+tbody tr:hover {
+    background-color: #e8f1fc;
+}
+
+/* =================================
+   LINHA COM MÉDIA BAIXA
+================================= */
+
+tr.media-baixa td {
+    background-color: #ffcccc !important;
+    color: #cc0000;
+    font-weight: bold;
+}
+
+/* =================================
+   BOTÃO EXCLUIR
+================================= */
+
+.botao-excluir {
+    background-color: #dc3545;
+    color: white;
+    padding: 9px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.botao-excluir:hover {
+    background-color: #b52a37;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 9px 5px;
+    }
+
+    .botao-excluir {
+        padding: 6px 8px;
+        font-size: 11px;
+    }
+
+}
