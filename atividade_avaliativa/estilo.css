@@ -11,8 +11,8 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f2f4f8;
-    color: #333;
+    background-color: #f3eaff;
+    color: #35204d;
     padding: 35px 50px;
 }
 
@@ -22,7 +22,7 @@ body {
 
 h1 {
     text-align: center;
-    color: #263b5e;
+    color: #6a32a8;
     font-size: 32px;
     margin-bottom: 35px;
 }
@@ -34,7 +34,7 @@ h1 {
 h2 {
     max-width: 1200px;
     margin: 25px auto 15px;
-    color: #263b5e;
+    color: #6a32a8;
     font-size: 22px;
 }
 
@@ -48,33 +48,35 @@ form {
     padding: 25px;
     background-color: #ffffff;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 15px rgba(106, 50, 168, 0.12);
 
     display: flex;
     align-items: end;
     gap: 20px;
 }
 
-/* CAMPOS DO FORMULÁRIO */
+.campo {
+    flex: 1;
+}
 
 form label {
     display: block;
     margin-bottom: 9px;
     font-weight: bold;
-    color: #444;
+    color: #49315f;
 }
 
 form input {
     width: 100%;
     padding: 12px;
-    border: 1px solid #ccc;
+    border: 1px solid #c9b3e2;
     border-radius: 7px;
     outline: none;
     font-size: 15px;
 }
 
 form input:focus {
-    border-color: #2878d0;
+    border-color: #853ec4;
 }
 
 /* =================================
@@ -84,7 +86,7 @@ form input:focus {
 form button {
     min-width: 130px;
     padding: 12px;
-    background-color: #2878d0;
+    background-color: #7838b5;
     color: white;
     border: none;
     border-radius: 7px;
@@ -95,7 +97,7 @@ form button {
 }
 
 form button:hover {
-    background-color: #185da8;
+    background-color: #57258b;
 }
 
 /* =================================
@@ -110,13 +112,11 @@ table {
     background-color: white;
     border-radius: 10px;
     overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 15px rgba(106, 50, 168, 0.12);
 }
 
-/* CABEÇALHO */
-
 thead {
-    background-color: #2878d0;
+    background-color: #7838b5;
     color: white;
 }
 
@@ -125,31 +125,26 @@ th {
     font-size: 15px;
 }
 
-/* CÉLULAS */
-
 td {
     padding: 15px;
     text-align: center;
-    border-bottom: 1px solid #eeeeee;
+    border-bottom: 1px solid #eee5f7;
 }
 
 /* LINHAS ALTERNADAS */
 
 tbody tr:nth-child(even) {
-    background-color: #f5f8fc;
-}
-
-tbody tr:hover {
-    background-color: #e8f1fc;
+    background-color: #f8f3ff;
 }
 
 /* =================================
    LINHA COM MÉDIA BAIXA
 ================================= */
 
-tr.media-baixa td {
-    background-color: #ffcccc !important;
-    color: #cc0000;
+tbody tr.media-baixa,
+tbody tr.media-baixa td {
+    background-color: #ffb8b8 !important;
+    color: #a00000 !important;
     font-weight: bold;
 }
 
@@ -171,6 +166,13 @@ tr.media-baixa td {
     background-color: #b52a37;
 }
 
+.zoro {
+    display: block;
+    width: 500px;
+    height: auto;
+    margin: 10px auto 20px;
+}
+
 /* =================================
    RESPONSIVIDADE
 ================================= */
@@ -189,6 +191,10 @@ tr.media-baixa td {
         flex-direction: column;
         align-items: stretch;
         gap: 12px;
+    }
+
+    .zoro {
+        width: 100%;
     }
 
     form button {
