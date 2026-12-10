@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="css/estilo.css">
     <title>Lista de Alunos</title>
 </head>
 <body>
@@ -36,7 +36,9 @@
 
     <h2>Alunos cadastrados</h2>
 
-    <table border="1">
+    <button  type="button" id="btnConsultarAluno" >Consultar aluno</button>
+
+    <table id="tabela-alunos" border="1">
 
         <thead>
             <tr>
@@ -72,7 +74,13 @@
 
     <img src="zoro.png" alt="ZORO" class="zoro">
 
-    <script src="script.js"></script>
+    <script src="js/model/alunos.js"></script>
+    <script src="js/model/calcular-media.js"></script>
+
+    <script src="js/view/tabela-view.js"></script>
+
+    <script src="js/controller/form-controller.js"></script>
+    <script src="js/controller/consulta-controller.js"></script>
 
 </body>
 </html>
