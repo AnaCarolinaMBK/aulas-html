@@ -1,3 +1,4 @@
+
 "use strict";
 
 var btnConsultar = document.getElementById("btnConsultarAluno");

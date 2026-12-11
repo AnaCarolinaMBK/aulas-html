@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Consulta de Alunos</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/responsivo.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Consulta de Alunos</h1>
+        <p>Pesquise e gerencie os alunos cadastrados.</p>
+    </header>
+
+    <main>
+
+        <section class="pesquisa-alunos">
+
+            <h2>Pesquisar aluno</h2>
+
+            <form id="formPesquisa">
+
+                <label for="pesquisarNome">Nome do aluno:</label>
+
+                <input
+                    type="text"
+                    id="pesquisarNome"
+                    placeholder="Digite o nome do aluno"
+                >
+
+                <button type="submit">Pesquisar</button>
+
+            </form>
+
+            <button type="button" id="listarTodos">
+                Listar todos
+            </button>
+
+        </section>
+
+        <section class="lista-alunos">
+
+            <h2>Alunos cadastrados</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Nota do trabalho</th>
+                        <th>Nota da prova</th>
+                        <th>Média</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody id="listaAlunos">
+
+                    <!-- Os alunos serão exibidos aqui futuramente -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <a href="cadastro.html">Voltar ao cadastro</a>
+
+    </main>
+
+    <footer>
+        <p>Sistema de Gerenciamento de Alunos</p>
+    </footer>
+
+
+    <script src="js/model/calcular-media.js"></script>
+    <script src="js/model/alunos.js"></script>
+
+    <script src="js/view/consulta-view.js"></script>
+
+    <script src="js/controller/consulta-controller.js"></script>
+
+
+
+</body>
+
+</html>

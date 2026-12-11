@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro de Alunos</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/responsivo.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Sistema de Gerenciamento de Alunos</h1>
+        <p>Gerencie os alunos e acompanhe suas notas.</p>
+    </header>
+
+    <main>
+
+        <section class="cadastro-aluno">
+
+            <h2>Cadastrar aluno</h2>
+
+            <form id="formulario">
+
+                <label for="nome">Nome do aluno:</label>
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite o nome do aluno"
+                    required
+                >
+
+                <label for="notaTrabalho">Nota do trabalho:</label>
+                <input
+                    type="number"
+                    id="notaTrabalho"
+                    min="0"
+                    max="10"
+                    step="0.1"
+                    placeholder="Digite a nota"
+                    required
+                >
+
+                <label for="notaProva">Nota da prova:</label>
+                <input
+                    type="number"
+                    id="notaProva"
+                    min="0"
+                    max="10"
+                    step="0.1"
+                    placeholder="Digite a nota"
+                    required
+                >
+
+                <button type="submit">Cadastrar aluno</button>
+
+                <p id="mensagem"></p>
+
+            </form>
+
+        </section>
+
+        <section class="acesso-consulta">
+
+            <h2>Alunos cadastrados</h2>
+
+            <p>Acesse a lista para consultar os alunos.</p>
+
+            <a href="consulta.html">Consultar alunos</a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Sistema de Gerenciamento de Alunos</p>
+    </footer>
+
+    <script src="js/model/calcular-media.js"></script>
+    <script src="js/model/alunos.js"></script>
+
+    <script src="js/view/cadastro-view.js"></script>
+
+    <script src="js/controller/consulta-controller.js"></script>
+
+</body>
+
+</html>

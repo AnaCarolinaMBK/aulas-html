@@ -1,17 +1,18 @@
+
 "use strict";
 
 var listaAlunos = document.getElementById("listaAlunos");
 
-// Adiciona um aluno na tabela
-function adicionarAlunoNaTabela(nome, notaTrabalho, notaProva, media) {
+// Cria uma linha para o aluno
+function criaLinhaAluno(aluno) {
 
     var linha = document.createElement("tr");
 
     linha.innerHTML = `
-        <td>${nome}</td>
-        <td>${notaTrabalho.toFixed(1)}</td>
-        <td>${notaProva.toFixed(1)}</td>
-        <td>${media.toFixed(1)}</td>
+        <td>${aluno.nome}</td>
+        <td>${aluno.trabalho.toFixed(1)}</td>
+        <td>${aluno.prova.toFixed(1)}</td>
+        <td>${aluno.media.toFixed(1)}</td>
         <td>
             <button type="button" class="botao-excluir">
                 Excluir
@@ -19,7 +20,24 @@ function adicionarAlunoNaTabela(nome, notaTrabalho, notaProva, media) {
         </td>
     `;
 
-    listaAlunos.appendChild(linha);
+    if (verificarMediaBaixa(aluno.media)) {
+        linha.classList.add("media-baixa");
+    }
+
+    return linha;
+}
+
+// Adiciona um aluno na tabela
+function adicionarAlunoNaTabela(nome, notaTrabalho, notaProva, media) {
+
+    var aluno = {
+        nome: nome,
+        trabalho: notaTrabalho,
+        prova: notaProva,
+        media: media
+    };
+
+    listaAlunos.appendChild(criaLinhaAluno(aluno));
 
     verificarMediasNaTabela();
 }
